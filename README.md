@@ -1,4 +1,4 @@
-# lampe
+# LearnMetal
 ZaimのAPIを使ってみる
 
 ## バージョン
