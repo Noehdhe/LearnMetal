@@ -1,4 +1,4 @@
-# fragge
+# lampe
 ZaimのAPIを使ってみる
 
 ## バージョン
